@@ -1,0 +1,29 @@
+{
+  "name": "popclip-paymos",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Official Paymos Checkout PopClip extension for macOS — open verified Paymos Checkout invoice links, inspect invoice IDs and currency amounts, and redact Paymos secrets locally.",
+  "license": "MIT",
+  "author": "Alex Volkov <alex@paymos.io>",
+  "homepage": "https://paymos.io/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Paymos-labs/popclip-paymos.git"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json && tsc -p tsconfig.conformance.json",
+    "validate": "node tests/validate-directory.mjs",
+    "test": "node --test tests/paymos.test.mjs",
+    "check": "npm run typecheck && npm run validate && npm test"
+  },
+  "devDependencies": {
+    "@popclip/types": "^2.6221.1",
+    "@types/node": "^22.20.8",
+    "js-yaml": "^4.1.1",
+    "typescript": "^5.9.3"
+  }
+}
