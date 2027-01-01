@@ -1,6 +1,6 @@
 {
   "name": "popclip-paymos",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "type": "module",
   "description": "Official Paymos Checkout PopClip extension for macOS — open verified Paymos Checkout invoice links, inspect invoice IDs and currency amounts, and redact Paymos secrets locally.",
